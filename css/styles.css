@@ -1396,6 +1396,115 @@ p {
   color: var(--gold-rich);
 }
 
+.blog-card__link svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* External Blogger Article Cards (2-column balanced row, strict non-overlapping 2-col grid) */
+.blog-grid--external {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  margin-top: 2rem;
+}
+
+.blog-card--external {
+  display: grid;
+  grid-template-columns: minmax(0, 44%) minmax(0, 1fr);
+  align-items: stretch;
+  height: 100%;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.blog-card--external:hover {
+  color: inherit;
+}
+
+.blog-card--external:hover .blog-card__link {
+  gap: 0.75rem;
+  color: var(--gold-rich);
+}
+
+.blog-card--external .blog-card__media {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  aspect-ratio: auto;
+  overflow: hidden;
+  background: #1a0207;
+}
+
+.blog-card--external .blog-card__media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.blog-card--external .blog-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.blog-card--external .blog-card__tag {
+  z-index: 1;
+  max-width: calc(100% - 1.8rem);
+}
+
+.blog-card--external .blog-card__body {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 1.65rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-wrap: break-word;
+}
+
+.blog-card--external .blog-card__body h3 {
+  font-size: 1.48rem;
+  line-height: 1.28;
+  margin-bottom: 0.7rem;
+}
+
+.blog-card--external .blog-card__body p {
+  font-size: 0.87rem;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+@media (max-width: 1080px) {
+  .blog-card--external {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .blog-card--external .blog-card__media {
+    aspect-ratio: 1 / 1;
+    height: auto;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .blog-grid--external {
+    grid-template-columns: 1fr;
+    margin-top: 1.85rem;
+  }
+}
+
 /* ---------- Contact Page Layout ---------- */
 .contact-grid {
   display: grid;
