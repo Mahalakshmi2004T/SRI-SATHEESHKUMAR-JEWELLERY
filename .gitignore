@@ -1,0 +1,14 @@
+# WordPress private export
+sskjewellery.WordPress.2026-12-24.xml
+
+# Private files
+.env
+.env.*
+*.sql
+*.zip
+wp-config.php
+
+# Development files
+node_modules/
+.DS_Store
+Thumbs.db
